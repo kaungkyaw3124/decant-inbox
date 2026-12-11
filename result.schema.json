@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "status": {"type": "string", "enum": ["complete", "continue", "blocked"]},
+    "summary": {"type": "string"},
+    "evidence": {"type": "string"},
+    "next_action": {"type": "string"}
+  },
+  "required": ["status", "summary", "evidence", "next_action"],
+  "additionalProperties": false
+}
